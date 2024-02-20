@@ -24,12 +24,16 @@ Y cada uno de estos elementos se les asigno una interfaz, dirección IP, Mascara
 
 ## Configuración y verificación funcionamiento
 
-###configuración básica Switch
+### Configuración básica Switch
 
 Se le añaden las VLans requeridas al Switch y en el puerto correspondiente se le asigna la VLan.
 
-###configuración básica Router
+### Configuración básica Router
 
 Se le añaden las VLans requeridas al Switch y en una interfaz se le asignan encapsulación, default Gateway y a quien le solicita la IP el DHCP por cada VLan, Luego en la ACL se le asigna a donde puede ir, adonde no y una estándar que permite cualquier otro tipo de dirección comunicarse por defecto, porque sino se activa el resto de intentos de comunicación serán denegados.
 
-###VOIP
+### VOIP
+
+### ACL
+Se crea una lista de reglas que dicen desde donde son validas las comunicaciones y hasta porque puertos es posible funcionando como un tipo de firewall basico, luego esta lista de reglas se le asigna a una interfaz en el Router y se le especifica donde se le aplica este bloqueo, INBOUND o OUTBOUND, esto decide donde se aplica el bloqueo
+![Imagen de WhatsApp 2024-02-19 a las 20 47 19_46f9599a](https://github.com/GermanG55/Lab1GestionRedes/assets/40509764/93d0a1cb-8e8b-43c2-af8b-bfee90f5b473)
