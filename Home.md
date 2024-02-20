@@ -33,7 +33,13 @@ Se le añaden las VLans requeridas al Switch y en el puerto correspondiente se l
 Se le añaden las VLans requeridas al Switch y en una interfaz se le asignan encapsulación, default Gateway y a quien le solicita la IP el DHCP por cada VLan, Luego en la ACL se le asigna a donde puede ir, adonde no y una estándar que permite cualquier otro tipo de dirección comunicarse por defecto, porque sino se activa el resto de intentos de comunicación serán denegados.
 
 ### VOIP
-EN el Router se configura una Vlan para VoIP y se le configura el servicio telefónico fijando el maximo de de teléfonos y luego asignando un numero y finalmente asignar a cada teléfono el numero, y en cada switch se modifica la interfaz que conecte con el teléfono a un puerto tipo Voice.
+EN el Router se configura una Vlan para VoIP y se le configura el servicio telefónico fijando el máximo de de teléfonos y luego asignando un numero y finalmente asignar a cada teléfono el numero, y en cada Switch se modifica la interfaz que conecte con el teléfono a un puerto tipo Voice.
 ### ACL
-Se crea una lista de reglas que dicen desde donde son validas las comunicaciones y hasta porque puertos es posible funcionando como un tipo de firewall basico, luego esta lista de reglas se le asigna a una interfaz en el Router y se le especifica donde se le aplica este bloqueo, INBOUND o OUTBOUND, esto decide donde se aplica el bloqueo
+Se crea una lista de reglas que dicen desde donde son validas las comunicaciones y hasta porque puertos es posible funcionando como un tipo de firewall básico, luego esta lista de reglas se le asigna a una interfaz en el Router y se le especifica donde se le aplica este bloqueo, INBOUND o OUTBOUND, esto decide donde se aplica el bloqueo.
 ![Imagen de WhatsApp 2024-02-19 a las 20 47 19_46f9599a](https://github.com/GermanG55/Lab1GestionRedes/assets/40509764/93d0a1cb-8e8b-43c2-af8b-bfee90f5b473)
+## Servers
+### DNS y Web Server
+Una configuración de IP estática en la que el servidor DNS esta configurado para traducir al servidor web para que pueda ser accedido por Internet y todos los PCs conocen la ubicación de este servidor DNS gracias al servidor DHCP, y el servidor web posee una pagina básica que posee un link que muestra una imagen.
+
+### DHCP Server y Printers
+Tiene una pool de IPs por VLan que asignan automáticamente una dirección IP, una mascara de red y una puerta de Enlace a los dispositivos que lo soliciten, además el VoIP tiene configurado extra el TFTP, además las impresores no tienen asignaciones de IP dinámica debido a que si se llegan a desconectar puede que una persona intente imprimir algo desde su impresora mas cercana pero debido a la asignación automática puede que use una impresora lejana o no llame ninguna impresora.
