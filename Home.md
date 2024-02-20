@@ -24,8 +24,12 @@ Y cada uno de estos elementos se les asigno una interfaz, dirección IP, Mascara
 
 ## Configuración y verificación funcionamiento
 
-#configuración básica Switch
+###configuración básica Switch
 
-Se le añaden las VLans requeridas al Switch y en el puerto correspondiente se le asigna la VLan
-#configuración básica Router
-#VOIP
+Se le añaden las VLans requeridas al Switch y en el puerto correspondiente se le asigna la VLan.
+
+###configuración básica Router
+
+Se le añaden las VLans requeridas al Switch y en una interfaz se le asignan encapsulación, default Gateway y a quien le solicita la IP el DHCP por cada VLan, Luego en la ACL se le asigna a donde puede ir, adonde no y una estándar que permite cualquier otro tipo de dirección comunicarse por defecto, porque sino se activa el resto de intentos de comunicación serán denegados.
+
+###VOIP
