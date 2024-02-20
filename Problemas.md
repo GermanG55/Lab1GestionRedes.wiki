@@ -2,4 +2,5 @@
 Personalmente llevaba año y medio sin hacer uso de cisco ni realizar trabajos con un enfoque mediano o grande en redes, entonces fue difícil inicialmente volver a hacer uso de cosas como subneteo y configuración atreves del CLI pero mientras mas trabajaba en el laboratorio mas agarraba un ritmo de trabajo mas eficaz.
 ### 2. VoIP, ETGRP y ACL: 
 A pesar de seguir guías y tutoriales no logre que funcionara correctamente ninguno de estos servicios, además que me demoraba demasiado probando las cosas porque intentaba configurarlo todo antes de probarlo en vez de ir probando todo el desarrollo que iba realizando y cuando ya observaba que si funcionaba implementarlo completamente.
-### 3. Malas Practicas. EN algunos momentos realice cambios a los routers y switches pero no guarde la configuración y debido a que hice mucho desarrollo que termino perjudicando mas mi progreso decidí reiniciar la simulación para volver a un estado que si funcionaba pero termine perdiendo mas progreso de lo esperado
+### 3. Malas Practicas:
+En algunos momentos realice cambios a los routers y switches pero no guarde la configuración y debido a que hice mucho desarrollo que termino perjudicando mas mi progreso decidí reiniciar la simulación para volver a un estado que si funcionaba pero termine perdiendo mas progreso de lo esperado
