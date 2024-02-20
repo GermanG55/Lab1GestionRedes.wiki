@@ -23,7 +23,9 @@ Y cada uno de estos elementos se les asigno una interfaz, dirección IP, Mascara
 ![image](https://github.com/GermanG55/Lab1GestionRedes/assets/40509764/04aabbb4-4d61-4492-91a0-c8d0a68530a0)
 
 ## Configuración y verificación funcionamiento
+
 #configuración básica Switch
+
 Se le añaden las VLans requeridas al Switch y en el puerto correspondiente se le asigna la VLan
 #configuración básica Router
 #VOIP
