@@ -24,6 +24,6 @@ Y cada uno de estos elementos se les asigno una interfaz, dirección IP, Mascara
 
 ## Configuración y verificación funcionamiento
 #configuración básica Switch
-Se le añaden las VLans requeridas al switch
+Se le añaden las VLans requeridas al Switch y en el puerto correspondiente se le asigna la VLan
 #configuración básica Router
 #VOIP
